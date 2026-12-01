@@ -18,7 +18,7 @@ I'm a third-year Computer Science & Engineering student who likes turning ideas 
 - 🔭 Currently working on: **Something**
 - 🌱 Currently learning: **Cybersecurity**
 - 🤝 Open to: **internships, collaborations, open-source contributions**
-- 💬 Ask me about: **Python, web development, Linux **
+- 💬 Ask me about: **Python, web development, Linux**
 - 📍 Based in: **Pune, Maharashtra, India**
 
 ## 🛠️ Tech Stack
